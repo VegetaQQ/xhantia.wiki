@@ -1,3 +1,5 @@
 Benvenuti nella Wiki di Xhantia!
 
- [[Boss]]
+- [[Boss]]
+- [[Dungeon]]
+- [[Item]]
